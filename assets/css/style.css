@@ -263,7 +263,27 @@ body {
   }
 .portfolio-grid {
     grid-template-columns: 1fr;
+
   }
+
+
+  .services-grid {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.services-section {
+  padding: 40px 15px;
+}
+
+.services-section h2 {
+  font-size: 1.7rem;
+}
+
+.services-intro {
+  font-size: 0.95rem;
+}
+
 }
 
 @media (max-width: 480px) {
@@ -293,4 +313,16 @@ body {
   }
 
 }
+.services-section h2 {
+  font-size: 1.5rem;
+}
+
+.services-intro {
+  font-size: 0.9rem;
+}
+
+.service-card h3 {
+  font-size: 1.05rem;
+}
+
 
